@@ -1,0 +1,38 @@
+{
+  "assistant_name": "Julie",
+
+  "wake_word": {
+    "model_paths": [],
+    "threshold": 0.5
+  },
+
+  "voice": {
+    "rate": 165,
+    "volume": 1.0,
+    "voice_index": 0
+  },
+
+  "ai": {
+    "provider": "anthropic"
+  },
+
+  "smart_home": {
+    "home_assistant_url": "http://homeassistant.local:8123",
+    "home_assistant_token": "YOUR_HOME_ASSISTANT_LONG_LIVED_TOKEN",
+    "devices": {
+      "living room light": "light.living_room",
+      "bedroom light":     "light.bedroom",
+      "tv":                "media_player.tv",
+      "fan":               "switch.fan",
+      "ac":                "climate.ac"
+    }
+  },
+
+  "spotify": {
+    "client_id": "YOUR_SPOTIFY_CLIENT_ID",
+    "client_secret": "YOUR_SPOTIFY_CLIENT_SECRET",
+    "redirect_uri": "http://localhost:8888/callback"
+  },
+
+  "autostart": true
+}

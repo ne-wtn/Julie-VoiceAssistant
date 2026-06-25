@@ -1,0 +1,42 @@
+# Julie Voice Assistant — requires Python 3.11 (NOT 3.13+/3.14, see SETUP_GUIDE.md)
+# Install with: pip install -r requirements.txt
+
+# Wake word detection (fully offline, no API key)
+openwakeword>=0.6.0
+
+# Microphone / audio I/O
+pyaudio==0.2.14
+
+# Speech-to-text (Google Web Speech API)
+SpeechRecognition==3.10.4
+
+# Text-to-speech
+pyttsx3==2.90
+
+# AI backend — Claude (default). For Gemini instead, also run:
+#   pip install google-genai
+# and set ai.provider to "gemini" in config.json
+anthropic>=0.40.0
+
+# Desktop UI
+customtkinter>=5.2.2
+
+# System tray icon
+pystray>=0.19.5
+Pillow>=10.4.0
+
+# Windows volume control
+pycaw>=20240210
+comtypes>=1.4.7
+
+# Windows screen brightness control
+screen-brightness-control>=0.23.0
+
+# Smart home (Home Assistant REST API)
+requests>=2.32.0
+
+# Spotify playback control
+spotipy>=2.24.0
+
+# Desktop notifications (timer alerts)
+plyer>=2.1.0

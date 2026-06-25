@@ -1,0 +1,26 @@
+# Secrets — never commit your real config
+config.json
+
+# Spotify cached auth token
+.cache
+
+# Custom wake word model files (personal voice recordings)
+*.onnx
+*.ppn
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
